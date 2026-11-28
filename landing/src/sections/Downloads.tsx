@@ -151,6 +151,10 @@ export default function Downloads() {
           ))}
         </div>
 
+        <p className="platforms-note">
+          <Rich text={t.downloads.macFirstOpen} />
+        </p>
+
         <aside className="notice">
           <h3>{t.downloads.notice.title}</h3>
           <p>

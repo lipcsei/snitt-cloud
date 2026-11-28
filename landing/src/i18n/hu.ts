@@ -349,6 +349,8 @@ export const hu: Strings = {
     otherFormats: 'Más formátum:',
     checksums: 'SHA-256 ellenőrzőösszegek',
     checking: 'Kiadás keresése…',
+    macFirstOpen:
+      '**macOS-en az első indításnál** a rendszer jelezheti, hogy nem tudja ellenőrizni a fejlesztőt. Ilyenkor nyisd meg a **Rendszerbeállítások → Adatvédelem és biztonság** panelt, és kattints a **Megnyitás mégis** gombra. Ezt csak egyszer kell megtenni.',
     notice: {
       title: 'Mire van szükség a gépeden?',
       body: 'A Snitt három külső eszközre támaszkodik, és ezeket **nem** csomagolja magába:',

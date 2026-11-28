@@ -204,6 +204,12 @@ export type Strings = {
     checksums: string;
     /** A gomb felirata, amíg a szerverről még nem jött meg a kiadás leírása. */
     checking: string;
+    /**
+     * A macOS-telepítő nincs Apple Developer ID-val aláírva és notarizálva (csak
+     * ad-hoc aláírás), ezért az első indítást a Gatekeeper megállítja: ez a sor
+     * mondja el, hogyan engedélyezhető.
+     */
+    macFirstOpen: string;
     notice: {
       title: string;
       body: string;

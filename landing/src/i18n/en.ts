@@ -341,6 +341,8 @@ export const en: Strings = {
     otherFormats: 'Other formats:',
     checksums: 'SHA-256 checksums',
     checking: 'Checking for a release…',
+    macFirstOpen:
+      '**On macOS, the first launch** may be stopped with a message that the developer cannot be verified. Open **System Settings → Privacy & Security** and click **Open Anyway**. You only need to do this once.',
     notice: {
       title: 'What do you need on your machine?',
       body: 'Snitt relies on three external tools, and it deliberately does **not** bundle them:',
