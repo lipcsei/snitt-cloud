@@ -349,6 +349,8 @@ export const de: Strings = {
     otherFormats: 'Weitere Formate:',
     checksums: 'SHA-256-Prüfsummen',
     checking: 'Suche nach einer Version…',
+    macFirstOpen:
+      '**Unter macOS kann der erste Start** mit dem Hinweis gestoppt werden, dass der Entwickler nicht überprüft werden kann. Öffne dann **Systemeinstellungen → Datenschutz & Sicherheit** und klicke auf **Dennoch öffnen**. Das ist nur einmal nötig.',
     notice: {
       title: 'Was brauchst du auf deinem Rechner?',
       body: 'Snitt stützt sich auf drei externe Werkzeuge und bringt sie bewusst **nicht** mit:',
